@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
-"""Reproducible Open-Science Release Verifier for SMA Research Platform v2026.12.15.
+"""Reproducible Open-Science Release Verifier for SMA Research Platform v2026.12.16.
 
 Zero external dependencies (Python 3.10+ stdlib only). Run from the repository root:
     python -B scripts/verify_release.py
 
 Verifies:
-  1. Required release files, UTF-8 without BOM, and strict LF line endings.
-  2. CITATION.cff structural conformance with CFF 1.2.0 (ready for Zenodo DOI minting).
-  3. Schema & scientific invariants across all bundled public JSON datasets under data/:
+  1. Required release files (19 files), UTF-8 without BOM, and strict LF line endings.
+  2. CITATION.cff structural conformance with CFF 1.2.0 (version 2026.12.16, ready for Zenodo DOI minting).
+  3. Schema & scientific invariants across all 10 bundled public datasets under data/:
      - platform-57axes-summary.json (57 canonical axes, 201/201 OT 26.12 profiles, SMN1!=SMN2, A57 Non-5q segregated)
      - adult-sma3-spur-a.json (3-bucket framework empirically open, 41 deduplicated CSF adults, 6 add-on benchmarks)
      - counterevidence-sma-null.json (14 December 2026 entries across 5 categories)
      - core-sma-targets-enrichment.json (26 reviewed human UniProtKB proteins + 2 pathway axes)
      - SMA-Axis-Index.json & SMA-Evidence-Graph.json (v159 cross-file consistency, 1,403 nodes, 2,569 edges, 100% edge integrity)
      - a51-a57-public-dossiers.json (7 axes A51-A57, 7 source reports, 67/67 live-verified PMIDs, A57 Non-5q segregated)
+     - nerve_muscle_triangulated_hypotheses_v2026.12.16.tsv (12 triangulated findings H01-H12, H05 C1S/C1R null closure)
+     - nerve_muscle_32target_matrix_v2026.12.16.tsv (32 targets, strict SMN1!=SMN2 Ensembl IDs, C1S/C1R SMA-Null)
+     - qmri_11muscle_sparing_summary_v2026.12.16.tsv (71 rows: 17 5q-SMA direct IPD vs 54 Non-SMA LGMD R9 / DM1 rows)
   4. WEB-02 F484/F485 firewall unit test suite (17/17 PASS).
   5. WEB-02 F484/F485 export firewall scan across the entire release tree (0 violations in track_b_aware, cc-by-4.0, and mit modes).
 
@@ -23,6 +26,7 @@ Track B non-commercial assets are excluded from this Track A MIT / CC BY 4.0 rel
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import io
 import json
@@ -53,6 +57,9 @@ REQUIRED_FILES = (
     "data/SMA-Axis-Index.json",
     "data/SMA-Evidence-Graph.json",
     "data/a51-a57-public-dossiers.json",
+    "data/nerve_muscle_triangulated_hypotheses_v2026.12.16.tsv",
+    "data/nerve_muscle_32target_matrix_v2026.12.16.tsv",
+    "data/qmri_11muscle_sparing_summary_v2026.12.16.tsv",
     "scripts/web02_public_export_firewall.py",
     "scripts/test_web02_firewall.py",
     "scripts/verify_release.py",
@@ -61,6 +68,11 @@ REQUIRED_FILES = (
 
 def _sha256(path: pathlib.Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _read_tsv(path: pathlib.Path) -> list[dict[str, str]]:
+    with path.open("r", encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f, delimiter="\t"))
 
 
 def _check_text_hygiene(root: pathlib.Path) -> tuple[list[str], int]:
@@ -97,7 +109,7 @@ def _check_citation_cff(path: pathlib.Path) -> list[str]:
         ("title", r'^title:\s*".+"\s*$'),
         ("message", r'^message:\s*".+"\s*$'),
         ("type", r"^type:\s*(?:dataset|software)\s*$"),
-        ("version", r'^version:\s*"2026\.12\.15"\s*$'),
+        ("version", r'^version:\s*"2026\.12\.16"\s*$'),
         ("date-released", r'^date-released:\s*"\d{4}-\d{2}-\d{2}"\s*$'),
         ("authors", r"^authors:\s*$"),
         ("family-names", r'^\s*-\s*family-names:\s*".+"\s*$'),
@@ -255,6 +267,57 @@ def _check_datasets(data_dir: pathlib.Path) -> tuple[list[str], dict]:
         "live_pmids_verified": f"{pmid_v.get('verifiedCount')}/{pmid_v.get('checkedCount')}",
     }
 
+    # 7. nerve_muscle_triangulated_hypotheses_v2026.12.16.tsv
+    hyp_rows = _read_tsv(data_dir / "nerve_muscle_triangulated_hypotheses_v2026.12.16.tsv")
+    expected_h = [f"H{i:02d}" for i in range(1, 13)]
+    got_h = [r.get("hypothesis_id") for r in hyp_rows]
+    if len(hyp_rows) != 12 or got_h != expected_h:
+        errors.append(f"nerve_muscle_triangulated_hypotheses expected 12 rows H01-H12, got {got_h}")
+    h05 = [r for r in hyp_rows if r.get("hypothesis_id") == "H05"]
+    if len(h05) != 1 or "PARK_PERMANENTLY_IN_SMA_NULL" not in h05[0].get("pre_wetlab_decision_and_action", ""):
+        errors.append("H05 C1S/C1R SMA-Null closure invariant failed in triangulated hypotheses TSV")
+    if any(not (r.get("epistemic_limits_and_caveats") or "").strip() for r in hyp_rows):
+        errors.append("Empty epistemic_limits_and_caveats in triangulated hypotheses TSV")
+    stats["nerve_muscle_hypotheses_v2026_12_16"] = {
+        "rows": len(hyp_rows),
+        "ids": got_h,
+    }
+
+    # 8. nerve_muscle_32target_matrix_v2026.12.16.tsv
+    mat_rows = _read_tsv(data_dir / "nerve_muscle_32target_matrix_v2026.12.16.tsv")
+    if len(mat_rows) != 32:
+        errors.append(f"nerve_muscle_32target_matrix expected 32 rows, got {len(mat_rows)}")
+    by_sym = {r.get("gene_symbol"): r for r in mat_rows}
+    if by_sym.get("SMN1", {}).get("ensembl_id") != fw.SMN1_ENSG or by_sym.get("SMN2", {}).get("ensembl_id") != fw.SMN2_ENSG:
+        errors.append("SMN1/SMN2 Ensembl invariant broken in nerve_muscle_32target_matrix TSV")
+    for null_sym in ("C1S", "C1R"):
+        if by_sym.get(null_sym, {}).get("pre_wetlab_verdict") != "PARK_PERMANENTLY_IN_SMA_NULL":
+            errors.append(f"{null_sym} expected PARK_PERMANENTLY_IN_SMA_NULL in 32-target matrix TSV")
+    verdict_counts: dict[str, int] = {}
+    for r in mat_rows:
+        v = r.get("pre_wetlab_verdict", "")
+        verdict_counts[v] = verdict_counts.get(v, 0) + 1
+    stats["nerve_muscle_32target_matrix_v2026_12_16"] = {
+        "rows": len(mat_rows),
+        "verdict_counts": verdict_counts,
+    }
+
+    # 9. qmri_11muscle_sparing_summary_v2026.12.16.tsv
+    qmri_rows = _read_tsv(data_dir / "qmri_11muscle_sparing_summary_v2026.12.16.tsv")
+    direct_q = [r for r in qmri_rows if (r.get("is_5q_sma_direct") or "").lower() == "true"]
+    non_sma_q = [r for r in qmri_rows if (r.get("is_5q_sma_direct") or "").lower() == "false"]
+    if len(qmri_rows) != 71 or len(direct_q) != 17 or len(non_sma_q) != 54:
+        errors.append(f"qmri_11muscle_sparing_summary expected 71 rows (17 direct, 54 Non-SMA), got total={len(qmri_rows)} direct={len(direct_q)} non_sma={len(non_sma_q)}")
+    if any(r.get("evidence_domain") != "5Q_SMA_DIRECT_IPD" for r in direct_q):
+        errors.append("qMRI direct/non-direct epistemic domain mismatch")
+    if any(r.get("evidence_domain") == "5Q_SMA_DIRECT_IPD" for r in non_sma_q):
+        errors.append("qMRI Non-SMA row mislabeled as 5Q_SMA_DIRECT_IPD")
+    stats["qmri_11muscle_sparing_v2026_12_16"] = {
+        "rows": len(qmri_rows),
+        "direct_5q_sma_rows": len(direct_q),
+        "non_sma_comparator_rows": len(non_sma_q),
+    }
+
     return errors, stats
 
 
@@ -276,7 +339,7 @@ def _run_firewall_unit_tests() -> tuple[list[str], dict]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Verify SMA Research Platform Open-Science Release v2026.12.15")
+    parser = argparse.ArgumentParser(description="Verify SMA Research Platform Open-Science Release v2026.12.16")
     parser.add_argument("--root", type=pathlib.Path, default=SCRIPT_DIR.parent, help="Release tree root directory")
     parser.add_argument("--json-out", type=pathlib.Path, help="Optional path to write verification report JSON")
     args = parser.parse_args(argv)
@@ -325,7 +388,7 @@ def main(argv: list[str] | None = None) -> int:
 
     report = {
         "schema": "sma_open_science_release_verification_v1",
-        "release_tag": "v2026.12.15",
+        "release_tag": "v2026.12.16",
         "verified_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "verdict": "PASS" if not errors else "FAIL",
         "files_checked": files_checked,
