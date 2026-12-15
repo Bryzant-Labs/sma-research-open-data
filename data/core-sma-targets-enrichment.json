@@ -1,0 +1,262 @@
+{
+  "schema": "sma_core_targets_uniprot_enrichment_v1",
+  "generatedUtc": "2026-12-15T01:05:03Z",
+  "source": "Live UniProtKB REST API (organism_id:9606 AND reviewed:true)",
+  "license": "CC BY 4.0 (derived public UniProtKB metadata)",
+  "proteinCount": 26,
+  "pathwayAxisCount": 2,
+  "targets": {
+    "ACTB": {
+      "symbol": "ACTB",
+      "name": "Actin, cytoplasmic 1",
+      "uniprot_id": "P60709",
+      "hgnc_id": "HGNC:132",
+      "description": "Actin is a highly conserved protein that polymerizes to produce filaments that form cross-linked networks in the cytoplasm of cells.",
+      "source": "UniProtKB reviewed human Swiss-Prot (P60709)",
+      "entityKind": "protein"
+    },
+    "ACVR2B": {
+      "symbol": "ACVR2B",
+      "name": "Activin receptor type-2B",
+      "uniprot_id": "Q13705",
+      "hgnc_id": "HGNC:174",
+      "description": "Transmembrane serine/threonine kinase activin type-2 receptor forming an activin receptor complex with activin type-1 serine/threonine kinase receptors (ACVR1, ACVR1B or ACVR1c).",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q13705)",
+      "entityKind": "protein"
+    },
+    "AGRN": {
+      "symbol": "AGRN",
+      "name": "Agrin",
+      "uniprot_id": "O00468",
+      "hgnc_id": "HGNC:329",
+      "description": "Depending on alternative splicing and post-translational modifications, it has a role in different processes, including neuromuscular junction formation and maintenance, and regulation of neurite outgrowth.",
+      "source": "UniProtKB reviewed human Swiss-Prot (O00468)",
+      "entityKind": "protein"
+    },
+    "CHDH": {
+      "symbol": "CHDH",
+      "name": "Choline dehydrogenase, mitochondrial",
+      "uniprot_id": "Q8NE62",
+      "hgnc_id": "HGNC:24288",
+      "description": "Catalyzes the dehydrogenation of choline to betaine aldehyde in the mitochondria.",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q8NE62)",
+      "entityKind": "protein"
+    },
+    "CHI3L1": {
+      "symbol": "CHI3L1",
+      "name": "Chitinase-3-like protein 1",
+      "uniprot_id": "P36222",
+      "hgnc_id": "HGNC:1932",
+      "description": "Carbohydrate-binding lectin with a preference for chitin.",
+      "source": "UniProtKB reviewed human Swiss-Prot (P36222)",
+      "entityKind": "protein"
+    },
+    "CHRNA1": {
+      "symbol": "CHRNA1",
+      "name": "Acetylcholine receptor subunit alpha",
+      "uniprot_id": "P02708",
+      "hgnc_id": "HGNC:1955",
+      "description": "Upon acetylcholine binding, the AChR responds by an extensive change in conformation that affects all subunits and leads to opening of an ion-conducting channel across the plasma membrane",
+      "source": "UniProtKB reviewed human Swiss-Prot (P02708)",
+      "entityKind": "protein"
+    },
+    "CHRND": {
+      "symbol": "CHRND",
+      "name": "Acetylcholine receptor subunit delta",
+      "uniprot_id": "Q07001",
+      "hgnc_id": "HGNC:1965",
+      "description": "After binding acetylcholine, the AChR responds by an extensive change in conformation that affects all subunits and leads to opening of an ion-conducting channel across the plasma membrane",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q07001)",
+      "entityKind": "protein"
+    },
+    "CHRNE": {
+      "symbol": "CHRNE",
+      "name": "Acetylcholine receptor subunit epsilon",
+      "uniprot_id": "Q04844",
+      "hgnc_id": "HGNC:1966",
+      "description": "After binding acetylcholine, the AChR responds by an extensive change in conformation that affects all subunits and leads to opening of an ion-conducting channel across the plasma membrane",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q04844)",
+      "entityKind": "protein"
+    },
+    "CHRNG": {
+      "symbol": "CHRNG",
+      "name": "Acetylcholine receptor subunit gamma",
+      "uniprot_id": "P07510",
+      "hgnc_id": "HGNC:1967",
+      "description": "After binding acetylcholine, the AChR responds by an extensive change in conformation that affects all subunits and leads to opening of an ion-conducting channel across the plasma membrane",
+      "source": "UniProtKB reviewed human Swiss-Prot (P07510)",
+      "entityKind": "protein"
+    },
+    "DOK7": {
+      "symbol": "DOK7",
+      "name": "Protein Dok-7",
+      "uniprot_id": "Q18PE1",
+      "hgnc_id": "HGNC:26594",
+      "description": "Probable muscle-intrinsic activator of MUSK that plays an essential role in neuromuscular synaptogenesis.",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q18PE1)",
+      "entityKind": "protein"
+    },
+    "GAP43": {
+      "symbol": "GAP43",
+      "name": "Neuromodulin",
+      "uniprot_id": "P17677",
+      "hgnc_id": "HGNC:4140",
+      "description": "This protein is associated with nerve growth.",
+      "source": "UniProtKB reviewed human Swiss-Prot (P17677)",
+      "entityKind": "protein"
+    },
+    "GDNF": {
+      "symbol": "GDNF",
+      "name": "Glial cell line-derived neurotrophic factor",
+      "uniprot_id": "P39905",
+      "hgnc_id": "HGNC:4232",
+      "description": "Neurotrophic factor that enhances survival and morphological differentiation of dopaminergic neurons and increases their high-affinity dopamine uptake.",
+      "source": "UniProtKB reviewed human Swiss-Prot (P39905)",
+      "entityKind": "protein"
+    },
+    "GLRA2": {
+      "symbol": "GLRA2",
+      "name": "Glycine receptor subunit alpha-2",
+      "uniprot_id": "P23416",
+      "hgnc_id": "HGNC:4327",
+      "description": "Subunit of heteromeric glycine-gated chloride channels.",
+      "source": "UniProtKB reviewed human Swiss-Prot (P23416)",
+      "entityKind": "protein"
+    },
+    "KCNA2": {
+      "symbol": "KCNA2",
+      "name": "Potassium voltage-gated channel subfamily A member 2",
+      "uniprot_id": "P16389",
+      "hgnc_id": "HGNC:6220",
+      "description": "Voltage-gated potassium channel that mediates transmembrane potassium transport in excitable membranes, primarily in the brain and the central nervous system, but also in the cardiovascular system.",
+      "source": "UniProtKB reviewed human Swiss-Prot (P16389)",
+      "entityKind": "protein"
+    },
+    "LRP4": {
+      "symbol": "LRP4",
+      "name": "Low-density lipoprotein receptor-related protein 4",
+      "uniprot_id": "O75096",
+      "hgnc_id": "HGNC:6696",
+      "description": "Mediates SOST-dependent inhibition of bone formation.",
+      "source": "UniProtKB reviewed human Swiss-Prot (O75096)",
+      "entityKind": "protein"
+    },
+    "MDM2": {
+      "symbol": "MDM2",
+      "name": "E3 ubiquitin-protein ligase Mdm2",
+      "uniprot_id": "Q00987",
+      "hgnc_id": "HGNC:6973",
+      "description": "E3 ubiquitin-protein ligase that mediates ubiquitination of p53/TP53, leading to its degradation by the proteasome.",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q00987)",
+      "entityKind": "protein"
+    },
+    "NCALD": {
+      "symbol": "NCALD",
+      "name": "Neurocalcin-delta",
+      "uniprot_id": "P61601",
+      "hgnc_id": "HGNC:7655",
+      "description": "May be involved in the calcium-dependent regulation of rhodopsin phosphorylation.",
+      "source": "UniProtKB reviewed human Swiss-Prot (P61601)",
+      "entityKind": "protein"
+    },
+    "OPA1": {
+      "symbol": "OPA1",
+      "name": "Dynamin-like GTPase OPA1, mitochondrial",
+      "uniprot_id": "O60313",
+      "hgnc_id": "HGNC:8140",
+      "description": "Dynamin-related GTPase that is essential for normal mitochondrial morphology by mediating fusion of the mitochondrial inner membranes, regulating cristae morphology and maintaining respiratory chain function.",
+      "source": "UniProtKB reviewed human Swiss-Prot (O60313)",
+      "entityKind": "protein"
+    },
+    "PAK4": {
+      "symbol": "PAK4",
+      "name": "Serine/threonine-protein kinase PAK 4",
+      "uniprot_id": "O96013",
+      "hgnc_id": "HGNC:16059",
+      "description": "Serine/threonine-protein kinase that plays a role in a variety of different signaling pathways including cytoskeleton regulation, cell adhesion turnover, cell migration, growth, proliferation or cell survival.",
+      "source": "UniProtKB reviewed human Swiss-Prot (O96013)",
+      "entityKind": "protein"
+    },
+    "PERP": {
+      "symbol": "PERP",
+      "name": "p53 apoptosis effector related to PMP-22",
+      "uniprot_id": "Q96FX8",
+      "hgnc_id": "HGNC:17637",
+      "description": "Component of intercellular desmosome junctions.",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q96FX8)",
+      "entityKind": "protein"
+    },
+    "RAPSN": {
+      "symbol": "RAPSN",
+      "name": "43 kDa receptor-associated protein of the synapse",
+      "uniprot_id": "Q13702",
+      "hgnc_id": "HGNC:9863",
+      "description": "Postsynaptic protein required for clustering of nicotinic acetylcholine receptors (nAChRs) at the neuromuscular junction.",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q13702)",
+      "entityKind": "protein"
+    },
+    "SARM1": {
+      "symbol": "SARM1",
+      "name": "NAD(+) hydrolase SARM1",
+      "uniprot_id": "Q6SZW1",
+      "hgnc_id": "HGNC:17074",
+      "description": "NAD(+) hydrolase, which plays a key role in axonal degeneration following injury by regulating NAD(+) metabolism.",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q6SZW1)",
+      "entityKind": "protein"
+    },
+    "SCN5A": {
+      "symbol": "SCN5A",
+      "name": "Sodium channel protein type 5 subunit alpha",
+      "uniprot_id": "Q14524",
+      "hgnc_id": "HGNC:10593",
+      "description": "Pore-forming subunit of Nav1.5, a voltage-gated sodium (Nav) channel that directly mediates the depolarizing phase of action potentials in excitable membranes.",
+      "source": "UniProtKB reviewed human Swiss-Prot (Q14524)",
+      "entityKind": "protein"
+    },
+    "STMN1": {
+      "symbol": "STMN1",
+      "name": "Stathmin",
+      "uniprot_id": "P16949",
+      "hgnc_id": "HGNC:6510",
+      "description": "Involved in the regulation of the microtubule (MT) filament system by destabilizing microtubules.",
+      "source": "UniProtKB reviewed human Swiss-Prot (P16949)",
+      "entityKind": "protein"
+    },
+    "TGFBR1": {
+      "symbol": "TGFBR1",
+      "name": "TGF-beta receptor type-1",
+      "uniprot_id": "P36897",
+      "hgnc_id": "HGNC:11772",
+      "description": "Transmembrane serine/threonine kinase forming with the TGF-beta type II serine/threonine kinase receptor, TGFBR2, the non-promiscuous receptor for the TGF-beta cytokines TGFB1, TGFB2 and TGFB3.",
+      "source": "UniProtKB reviewed human Swiss-Prot (P36897)",
+      "entityKind": "protein"
+    },
+    "TIE1": {
+      "symbol": "TIE1",
+      "name": "Tyrosine-protein kinase receptor Tie-1",
+      "uniprot_id": "P35590",
+      "hgnc_id": "HGNC:11809",
+      "description": "Transmembrane tyrosine-protein kinase that may modulate TEK/TIE2 activity and contribute to the regulation of angiogenesis",
+      "source": "UniProtKB reviewed human Swiss-Prot (P35590)",
+      "entityKind": "protein"
+    },
+    "NMJ_AXIS": {
+      "symbol": "NMJ_AXIS",
+      "name": "Neuromuscular Junction Integrity & Synaptic Transmission Axis",
+      "description": "Composite anatomical and functional axis covering presynaptic acetylcholine release, postsynaptic AChR clustering (Agrin-LRP4-MuSK-DOK7-Rapsyn), and NMJ fatigability in 5q SMA.",
+      "entityKind": "pathway_axis",
+      "uniprot_id": null,
+      "hgnc_id": null,
+      "source": "Curated 5q SMA axis catalog"
+    },
+    "CEREBELLUM_AXIS": {
+      "symbol": "CEREBELLUM_AXIS",
+      "name": "Cerebellar Circuit & Systemic Pathology Axis",
+      "description": "Composite anatomical axis tracking cerebellar circuit vulnerability and incomplete cerebellar restoration after SMN-directed therapy in severe 5q SMA.",
+      "entityKind": "pathway_axis",
+      "uniprot_id": null,
+      "hgnc_id": null,
+      "source": "Curated 5q SMA axis catalog"
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "schema": "sma_counterevidence_sma_null_v1",
+  "asOf": "2026-12-15",
+  "generatedUtc": "2026-12-15T00:32:56Z",
+  "license": "CC BY 4.0 (derived public scientific summary)",
+  "epistemicNotice": "Every clinical failure, primary-source recalculation, cohort overlap correction, and pre-wet-lab structural kill is preserved permanently to prevent wasted experiments and inflated claims (#362).",
+  "totals": {
+    "entriesInDec2026Addendum": 14,
+    "clinicalFailuresAndCeilings": 5,
+    "safetyKillSwitches": 2,
+    "primarySourceRecalculations": 5,
+    "structuralPreWetLabKills": 2
+  },
+  "entries": [
+    {
+      "id": "SMA-NULL-01",
+      "category": "CLINICAL_TRIAL_CEILING",
+      "title": "SAPPHIRE Phase 3 (Apitegromab + SMN DMT): Pediatric 2–12y Primary Hit, 20 mg/kg NS, Adult Transfer Open",
+      "axes": [
+        "A24",
+        "A31"
+      ],
+      "status": "PEDIATRIC_ONLY_ADULT_OPEN",
+      "cohort": "Ages 2–12y non-ambulatory on Nusinersen/Risdiplam (n=156 primary); exploratory 13–21y (n=32)",
+      "summary": "Combined apitegromab (10 & 20 mg/kg) achieved +1.8 HFMSE points vs placebo (95% CI 0.30–3.32, p=0.019) in ages 2–12y non-ambulatory SMA; the 20 mg/kg arm alone was +1.4 (95% CI -0.34 to 3.13, p=0.11, non-significant). Efficacy in adults >21 years and ambulant SMA Type III remains unproven.",
+      "references": [
+        {
+          "label": "PMID:40818473",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40818473/"
+        },
+        {
+          "label": "NCT05156320",
+          "url": "https://clinicaltrials.gov/study/NCT05156320"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-02",
+      "category": "CLINICAL_TRIAL_FAILURE",
+      "title": "RESILIENT Phase 3 (Taldefgrobep alfa + DMT): Missed Primary ITT Endpoint",
+      "axes": [
+        "A24",
+        "A31"
+      ],
+      "status": "MISSED_PRIMARY",
+      "cohort": "5q SMA on stable SMN therapy",
+      "summary": "Anti-myostatin adnectin taldefgrobep alfa missed its primary ITT MFM32 endpoint (+0.575 points vs placebo, p=0.255, non-significant), underscoring that myostatin blockade alone does not generalize reliably across heterogeneous SMA cohorts.",
+      "references": [
+        {
+          "label": "NCT05337553",
+          "url": "https://clinicaltrials.gov/study/NCT05337553"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-03",
+      "category": "CLINICAL_TRIAL_FAILURE",
+      "title": "MANATEE Phase 2/3 (GYM329 + Risdiplam): Discontinued March 2026",
+      "axes": [
+        "A24",
+        "A31"
+      ],
+      "status": "DISCONTINUED",
+      "cohort": "Ambulant and non-ambulant pediatric/adolescent SMA on risdiplam",
+      "summary": "The GYM329 (anti-latent myostatin sweeping antibody) + risdiplam program was discontinued in March 2026, leaving SAPPHIRE as the sole positive pediatric Phase 3 anti-myostatin readout and reinforcing the need for non-myostatin mechanisms in adults.",
+      "references": [
+        {
+          "label": "NCT05115110",
+          "url": "https://clinicaltrials.gov/study/NCT05115110"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-04",
+      "category": "CLINICAL_TRIAL_FAILURE",
+      "title": "Historical Non-SMN RCT Nulls (Olesoxime, Valproate, Riluzole, Hydroxyurea, Celecoxib)",
+      "axes": [
+        "A02",
+        "A09",
+        "A33",
+        "A38"
+      ],
+      "status": "CLINICAL_NULL",
+      "cohort": "Pre-DMT SMA Type II/III randomized controlled trials",
+      "summary": "Five distinct neuroprotective, HDAC-inhibitory, or anti-inflammatory small-molecule repurposing programs (Olesoxime OLEOS, Valproate CARNI-VAL NCT00227266 with weight/carnitine toxicity, Riluzole, Hydroxyurea, and Celecoxib) failed primary motor endpoints in controlled SMA trials.",
+      "references": [
+        {
+          "label": "NCT00227266",
+          "url": "https://clinicaltrials.gov/study/NCT00227266"
+        },
+        {
+          "label": "PMID:28238740",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28238740/"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-05",
+      "category": "CLINICAL_TRIAL_FAILURE",
+      "title": "ARGX-119 (Adimanebart) Phase 2a ALS Terminated for Futility (Aug 2026); SMA Phase 2 Excludes Adults >=18y",
+      "axes": [
+        "A07",
+        "A46"
+      ],
+      "status": "ALS_FUTILITY_AND_ADULT_SMA_GAP",
+      "cohort": "ALS Phase 2a (NCT06441682 terminated) vs pediatric SMA Phase 2 (NCT07287982 ages 5–<18y)",
+      "summary": "Termination of the MuSK agonist ARGX-119 in ALS for futility (Aug 12, 2026) demonstrates that MuSK agonism requires preserved motor units with reversible NMJ transmission defects rather than rapid degeneration. Meanwhile, the ongoing SMA Phase 2 trial (NCT07287982, n=60 on stable DMT) enrolls only ages 5–<18y, leaving adults >=18y completely unstudied.",
+      "references": [
+        {
+          "label": "NCT06441682",
+          "url": "https://clinicaltrials.gov/study/NCT06441682"
+        },
+        {
+          "label": "NCT07287982",
+          "url": "https://clinicaltrials.gov/study/NCT07287982"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-06",
+      "category": "SAFETY_KILL_SWITCH",
+      "title": "Systemic Anti-CD47 Monoclonal Antibodies (0/16 Approved — Hematologic Toxicity)",
+      "axes": [
+        "A45",
+        "A38"
+      ],
+      "status": "KILLED_SYSTEMIC",
+      "cohort": "Cross-indication clinical oncology/hematology safety record",
+      "summary": "Zero of 16 systemic anti-CD47 antibody programs reached approval due to on-target erythrocyte/platelet clearance (anemia and thrombocytopenia). Systemic CD47 blockade is excluded for chronic SMA; any CD47 modulation requires strictly tissue-restricted or synonymous splicing/RNA approaches.",
+      "references": [
+        {
+          "label": "Open Targets 26.12 CD47",
+          "url": "https://platform.opentargets.org/target/ENSG00000196776"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-07",
+      "category": "SAFETY_KILL_SWITCH",
+      "title": "Terazosin Repurposing for PGK1 Activation Blocked by ADRA1A Vasodilatory Safety Liability",
+      "axes": [
+        "A03",
+        "A14"
+      ],
+      "status": "EXCLUDED_REPURPOSING",
+      "cohort": "Open Targets 26.12 safety & pharmacovigilance profile",
+      "summary": "Although terazosin binds PGK1 in preclinical motor-neuron models, its primary alpha-1 adrenergic antagonism (ADRA1A: 28 Open Targets safety records, 11 clinical warnings) causes orthostatic hypotension and syncope in neuromuscular patients. Only ADRA1A-free selective PGK1 activators merit preclinical evaluation.",
+      "references": [
+        {
+          "label": "PMID:31465301",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31465301/"
+        },
+        {
+          "label": "Open Targets ADRA1A",
+          "url": "https://platform.opentargets.org/target/ENSG00000120907"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-08",
+      "category": "PRIMARY_RECALCULATION",
+      "title": "A52 Primary Recalculation: ZPR1/R-Loop γH2AX Fold-Change (5.04 -> 5.31) & Delta-Method SEM (~1.12 vs ±0.03)",
+      "axes": [
+        "A52"
+      ],
+      "status": "RECALCULATED_CORRECTION",
+      "cohort": "Primary figure quantification audit (PMID:31828288)",
+      "summary": "Independent re-derivation of reported R-loop/DNA-damage rescue statistics confirmed Welch SMN recovery (p=0.0059) while flagging that the γH2AX fold-change ratio shifts from 5.04 to 5.31 and propagated delta-method fold-change SEM is ~1.12 rather than the printed ±0.03. Furthermore, full-length SETX (2,677 aa / ~8.03 kb, ALS4 GOF risk) exceeds scAAV9 capacity.",
+      "references": [
+        {
+          "label": "PMID:31828288",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31828288/"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-09",
+      "category": "PRIMARY_RECALCULATION",
+      "title": "A54 Primary Recalculation: NURTURE Baseline pNF-H by SMN2 Copy Number (p=0.001 -> p=0.182)",
+      "axes": [
+        "A54"
+      ],
+      "status": "RECALCULATED_CORRECTION",
+      "cohort": "NURTURE presymptomatic infants (2 vs 3 SMN2 copies)",
+      "summary": "Re-evaluating baseline plasma pNF-H separation by SMN2 copy number under exact group statistics shifts nominal p=0.001 to p=0.182, reinforcing that pNF-H/NfL show a profound infantile-vs-adult floor effect and cannot substitute for functional reserve biomarkers in chronic adult SMA Type III.",
+      "references": [
+        {
+          "label": "PMID:31704158",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31704158/"
+        },
+        {
+          "label": "PMID:37409780",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37409780/"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-10",
+      "category": "PRIMARY_RECALCULATION",
+      "title": "A55 Patient-Level Bulbar Resolution (PMC11564226): Exact 7/7 Oral-Impaired, 0/6 Dynamic FEES–VFSS Pairs & Pt 8 PAS=2",
+      "axes": [
+        "A55"
+      ],
+      "status": "RESOLVED_PRIMARY_TABLES",
+      "cohort": "Treated SMA patients evaluated by FEES/SEES and VFSS (Tables 2–3, n=10)",
+      "summary": "Extracting patient-level Tables 2–3 tightens marginal Fréchet bounds to exact 7/7 (full oral intake with impaired swallowing efficacy) and 4/4 (full oral intake with dynamic FEES), proves 0/6 paired dynamic FEES–VFSS assessments (Pt 5, 7, 8, 10 received static SEES vs VFSS), and resolves the PAS < 3 count (3/8: Pt 3=1, Pt 8=2, Pt 10=1).",
+      "references": [
+        {
+          "label": "PMID:39230607",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39230607/"
+        },
+        {
+          "label": "PMC11564226",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11564226/"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-11",
+      "category": "PRIMARY_RECALCULATION",
+      "title": "A54 Adult CSF Proteomics Deduplication: Heidelberg Overlap (PXD016757 ⊂ PXD054900 -> 24 Unique Adults, Never 34) & Cross-Cohort Contrast Mismatch",
+      "axes": [
+        "A54",
+        "A38"
+      ],
+      "status": "DEDUPLICATED_CONTRAST_MISMATCH",
+      "cohort": "3 truly independent adult-only PRIDE cohorts (n=41 unique adults: Heidelberg 24 + Münster 10 + Essen 7); segregated mixed-age PXD047529 (61 total SMA) & PXD060060 (13 total SMA, 1 SMA III)",
+      "summary": "Heidelberg PXD016757 (n=10) is explicitly a subset of PXD054900 (n=24 unique adults, strictly adult-only — never pediatric). Across the 3 truly independent adult-only cohorts, zero individual proteins replicate longitudinally across matched adult-only contrasts. Because Heidelberg (PXD054900) evaluates correlation with HFMSE change, mixed-age Italy (PXD047529, 61 total SMA) evaluates mean longitudinal change over time, and Münster (PXD051600, n=10 adults) is null, these are different statistical contrasts (a protein can increase on average while increasing less in patients with larger motor gains) — yielding neither a direct sign contradiction nor independent cross-cohort confirmation for C1S, C4A, C7, or DAG1.",
+      "references": [
+        {
+          "label": "PXD054900",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD054900"
+        },
+        {
+          "label": "PXD051600",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD051600"
+        },
+        {
+          "label": "PXD065345",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD065345"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-12",
+      "category": "PRIMARY_RECALCULATION",
+      "title": "A51 Multi-Organ Ratio Audit (PMC13438885) & A54 Absence of Validated Binary 50% qMRI Fat-Fraction Cliff",
+      "axes": [
+        "A51",
+        "A54"
+      ],
+      "status": "RECALCULATED_CORRECTION",
+      "cohort": "Human multi-organ SMA cohort (19/113) & longitudinal adult Dixon qMRI studies",
+      "summary": "Primary Table 3a yields exact 19/113 = 16.81% (vs rounded 16.7%). Separately, adult qMRI cohorts demonstrate that no validated binary 50% fat-fraction reversibility cliff exists: Gallone 35832502 (5/6 entered >50% thigh mFF and 5/5 non-ceiling gained >=3 HFMSE, p=0.042), Mensch 41872987 (54-mo clinical stability despite +0.47%/yr mFF), and Hooijmans 35052014 (>50% was a technical DTI SNR exclusion, not a clinical cutoff). In Birkbeck 41570734 (n=10), thigh group means were 54.8 ± 23.8% mFF and 1.28 ± 1.76 cm-3 min-1 fasciculation rate, but group-level marginal means alone cannot identify individual-level activity above 50% mFF (paired patient/muscle-level data are required).",
+      "references": [
+        {
+          "label": "PMID:35832502",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35832502/"
+        },
+        {
+          "label": "PMID:41570734",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41570734/"
+        },
+        {
+          "label": "PMID:41872987",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41872987/"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-13",
+      "category": "STRUCTURAL_KILL_SWITCH",
+      "title": "C1S_pmpnn_033_WT Parked in SMA-Null on Pre-Wet-Lab Computational Conflicts (Boltz-2 hC1r 0.8032 > hC1s 0.5638; Reverse Control Beat Forward)",
+      "axes": [
+        "A38",
+        "A53"
+      ],
+      "status": "PARKED_PRE_WETLAB",
+      "cohort": "Pre-wet-lab computational structural selectivity & GTEx/gnomAD audit (not experimental binding measurements)",
+      "summary": "Pre-wet-lab computational model conflicts (not experimental binding measurements) justify holding and parking C1S_pmpnn_033_WT before spending wet-lab budget: in Boltz-2, C1S_pmpnn_033_WT made 0 intended CCP1 contacts on hC1s (ipTM 0.5638, -23.91 REU) while 3/3 matched reverse controls docked the identical cationic SP loop and beat forward in tmol ddG (-24.95 vs -23.91 REU), and hC1r scored 0.8032 (-39.03 REU) on its uncleaved zymogen cleft. Combined with gnomAD v4 p.Val327Leu (EAS 3.084%) in the intended CCP1 epitope, a 56.6x hepatic GTEx sink (663.52 vs 11.72 TPM), and absence of a replicated matched-contrast adult CSF complement signal, the design is parked ($0 wet-lab spent).",
+      "references": [
+        {
+          "label": "A38 Dossier",
+          "url": "/axes/a38-neuroinflammation-complement-glia/"
+        }
+      ]
+    },
+    {
+      "id": "SMA-NULL-14",
+      "category": "STRUCTURAL_KILL_SWITCH",
+      "title": "Pre-Wet-Lab Biologic & Small-Molecule Kills: T5_MAT021 (hTfR2 Hepatic Risk), cand4 (0/8 Rev > Fwd), CDK5:p25 & PAK1 Calibration Inversion",
+      "axes": [
+        "A16",
+        "A05",
+        "A21",
+        "A37"
+      ],
+      "status": "KILLED_OR_DEFERRED",
+      "cohort": "Orthogonal multi-engine structural & chemoinformatics gate",
+      "summary": "T5_MAT021 and 3 rigid shuttle fusions were eliminated for predicted hTfR2 hepatic cross-reactivity (669x liver expression ratio; surviving candidate T5_MAT018_0MHC explicitly requires experimental hTfR2 BLI kill-switch testing and is never claimed hTfR2-free). All 8 cand4_M1..M8 designs failed reverse-control inversion (Rev > Fwd). CDK5:p25 small molecules were killed for selectivity and Z406729444 (PAK1) deferred for inverted computational calibration.",
+      "references": [
+        {
+          "label": "Falsification Ledger",
+          "url": "/falsifications/"
+        }
+      ]
+    }
+  ]
+}

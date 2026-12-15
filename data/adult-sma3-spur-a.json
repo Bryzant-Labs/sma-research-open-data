@@ -1,0 +1,252 @@
+{
+  "schema": "sma_adult_sma3_spur_a_v1",
+  "asOf": "2026-12-15",
+  "generatedUtc": "2026-12-15T00:32:56Z",
+  "license": "CC BY 4.0 (derived public scientific synthesis)",
+  "epistemicBanner": "Research synthesis strictly separating human clinical/physiological measurements from preclinical hypotheses (#362). Pediatric trial outcomes (e.g., SAPPHIRE ages 2–12y) are never extrapolated as proven adult SMA Type III efficacy, and Non-5q SMA (A57) is strictly segregated.",
+  "overarchingQuestion": "What fraction of persistent functional impairment in long-standing, already SMN-treated adult SMA Type III arises from modifiable dysfunction of surviving motor units versus irreversible structural loss?",
+  "threeBucketDecomposition": {
+    "cohortScope": "Chronic treated adult SMA Type II/III (multi-decade disease duration on stable Nusinersen or Risdiplam)",
+    "empiricalStatus": "CONCEPTUAL_FRAMEWORK_EXACT_SHARE_EMPIRICALLY_OPEN",
+    "combinedModifiableReserveOverall": "Exact population-wide recoverable percentage is NOT yet empirically quantified from paired adult SMA III cohorts (conceptual 3-bucket framing only; unsuitable for individual prognosis; total walking distance, minute-by-minute fatigability, and RNS decrement are distinct endpoints that can diverge).",
+    "combinedModifiableWalkingFatigability": "Empirically open at population level; measured adult cohorts document persistent walking fatigability (e.g., 26/38 = 68.4% baseline >=10% drop in Govoni 2024; n=23 paired unchanged at 14 mo, p=0.8) without a fitted recoverable fraction.",
+    "buckets": [
+      {
+        "id": "BUCKET_A",
+        "name": "Irreversible Alpha-Motoneuron Loss & Structural Ceiling",
+        "estimatedShare": "Primary structural baseline (exact % share not empirically fitted across paired adult SMA III cohorts)",
+        "modifiability": "IRREVERSIBLE_STRUCTURAL_CEILING",
+        "evidence": [
+          "MScanFit MUNE reduced -29% in walkers (56 vs 79), -66% in sitters, -76% in non-sitters; 53/65 (83%) of normal-CMAP patients are already MUNE-depleted via +42% collateral reinnervation (PMC12690616).",
+          "Cervical spinal cord gray-matter CSA atrophy (11.90 vs 13.92 mm2, d=0.93; PMID:42493651) and 0% adult alpha-MN regeneration (Hsieh 2025, PMID:40180233).",
+          "MUNIX distinguishes chronic loss (AUC=0.92, n=71; Sole-Cruz 2026, PMID:41772190); end-stage fatty replacement and fixed joint contractures cap absolute maximal force."
+        ],
+        "references": [
+          {
+            "label": "PMC12690616",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690616/"
+          },
+          {
+            "label": "PMID:40180233",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40180233/"
+          },
+          {
+            "label": "PMID:41772190",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41772190/"
+          }
+        ]
+      },
+      {
+        "id": "BUCKET_B",
+        "name": "Modifiable NMJ Synaptic Transmission Failure & Activity-Dependent Fatigability",
+        "estimatedShare": "Measured persistent subset defect (exact % of total disability empirically open)",
+        "modifiability": "MEASURED_PERSISTENT_DEFECT_IN_SUBSETS",
+        "evidence": [
+          "Mixed pretreatment distal median RNS (PMC12690616, PMID:41369146, n=102): 13/102 (12.7%, >=10% decrement) is nested inside 39/102 (38.2%, >=5% decrement) — these are patient proportions, not decrement amplitudes; proximal/multi-nerve cohorts reach 17/35 (49%) >10% (PMID:23115209).",
+          "Post-SMN persistence with explicit sample uncertainty: in Arnold 2021 (PMID:34466806), the paired adult spinal-accessory 3 Hz RNS subset (n=8) was -16.9% baseline vs -13.9% at 14 mo (p=0.5863, statistically uncertain; cross-sectional subset in Abstract/Fig 2A differs). In Govoni 2024 (PMID:39096012), baseline 6MWT was n=48 (n=27 paired at 14 mo: 10/27 >=+30 m, 13 stable, 4 <=-30 m), while minute-by-minute fatigability (n=38 baseline, 26/38 = 68.4% >=10%; n=23 paired) did not change significantly (p=0.8) and did not predict walking distance gain (p=0.7); Stolte 2024 (PMID:39360659, n=14) found persistent fatigability up to 70 mo.",
+          "Pharmacotherapy & clinical gap: SPACE pyridostigmine (NCT02941328, PMID:36632180, n=35 treatment-naive) showed null primary R-9HPT (p=0.80) vs secondary ESTCS endurance HR=0.30; SYNAPSE-SMA (NCT05794139, Ignaseclant/NMD670, n=52 on stable DMT) completed May 2026 (last update June 3, 2026) with results pending; ARGX-119 SMA Phase 2 (NCT07287982, MuSK agonist) currently excludes adults >=18y."
+        ],
+        "references": [
+          {
+            "label": "PMID:41369146",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41369146/"
+          },
+          {
+            "label": "PMID:34466806",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34466806/"
+          },
+          {
+            "label": "PMID:39096012",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39096012/"
+          },
+          {
+            "label": "PMID:36632180",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36632180/"
+          },
+          {
+            "label": "NCT05794139",
+            "url": "https://clinicaltrials.gov/study/NCT05794139"
+          },
+          {
+            "label": "NCT07287982",
+            "url": "https://clinicaltrials.gov/study/NCT07287982"
+          }
+        ]
+      },
+      {
+        "id": "BUCKET_C",
+        "name": "Provisional Surviving-MN Hypoexcitability & Sub-Threshold Circuit Recruitment",
+        "estimatedShare": "Provisional open-label PoC signal (exact % share empirically open; sham-controlled trials required)",
+        "modifiability": "PROVISIONAL_HUMAN_POC_N3",
+        "evidence": [
+          "Axonal excitability abnormalities (SDTC, I-V, refractoriness) persist unchanged after adult nusinersen loading (Alaamel 2025, PMID:40879446); human SMA3 shows impaired H-reflex excitability (Simon 2025, PMID:39982868).",
+          "Epidural spinal cord stimulation proof-of-concept (Prat-Ortega 2025, Nature Medicine, PMID:39910271, PMC13000922, NCT05430113 — strictly n=3 open-label non-sham): in the n=2 already nusinersen-treated chronic adults, 29-day SCS unlocked +20 m (+27.7%, SMA02 age 55y) and +24 m (+23.5%, SMA03 age 30y) on 6MWT plus hip kinematics gains persisting OFF-stimulation."
+        ],
+        "references": [
+          {
+            "label": "PMID:40879446",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40879446/"
+          },
+          {
+            "label": "PMID:39982868",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39982868/"
+          },
+          {
+            "label": "PMID:39910271",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39910271/"
+          }
+        ]
+      }
+    ]
+  },
+  "qmriMuscleReserve": {
+    "verdict": "NO_VALIDATED_BINARY_50PCT_CLIFF",
+    "headline": "Muscle fat fraction (mFF) is a compartment-stratification biomarker, NOT a validated binary 50% reversibility cliff.",
+    "keyEvidence": [
+      {
+        "study": "Gallone et al. 2022 (PMID:35832502, n=6 treated adults, 14 mo)",
+        "finding": "5/6 adults entered with thigh mFF >50% (mean 59.8%, vastus lateralis 67.5%), one ambulated after 50 yr at 64.8% thigh mFF, and all 5/5 non-ceiling patients gained >=3 HFMSE points (median +3.5, p=0.042).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35832502/"
+      },
+      {
+        "study": "Birkbeck et al. 2026 (PMID:41570734, n=10 SMA III + 10 HC)",
+        "finding": "Reported thigh group means of 54.8 ± 23.8% mFF and 1.28 ± 1.76 cm-3 min-1 MUMRI fasciculation rate (p=0.002); group-level marginal means alone cannot identify individual-level activity above 50% mFF (and fasciculations do not measure functional recovery) — paired patient/muscle-level data are required. Tongue mFF was normal (13.9% vs 13.0%, p=0.393).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41570734/"
+      },
+      {
+        "study": "Mensch et al. 2026 (PMID:41872987, n=9 adults, 20 muscles, median 54 mo Nusinersen)",
+        "finding": "mFF rose +0.47%/yr (p=0.011; fastest in lower leg +0.94%/yr vs thigh +0.40%/yr) while clinical scales remained stable (delta mFF vs delta clinical NS), demonstrating structural-functional dissociation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41872987/"
+      },
+      {
+        "study": "Hooijmans et al. 2022 (PMID:35052014, n=13 upper arm)",
+        "finding": "Upper-arm FF >50% was strictly a technical DTI SNR exclusion, not a clinical cutoff. Major measurement gap: zero longitudinal treated adult Dixon qMRI cohorts exist for forearm/hand despite RULM focus.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35052014/"
+      }
+    ]
+  },
+  "deduplicatedAdultCsfProteomics": {
+    "independentAdultCohorts": 3,
+    "uniqueStudyLevelAdults": 41,
+    "overlapCorrection": "Heidelberg PXD016757 (n=10) is a subset of PXD054900 (n=24 unique adults total, never 34), strictly adult-only.",
+    "replicatedIndividualProteinsAdultOnly": 0,
+    "crossAgeConcordantProtein": "SEMA7A (DOWN across Heidelberg adult PXD054900 and mixed-age Italy PXD047529).",
+    "crossCohortContrastCaveat": "Heidelberg (PXD054900, n=24 unique adults including the n=10 PXD016757 subset) evaluates correlation with HFMSE change, whereas mixed-age Italy (PXD047529, 61 total SMA patients) evaluates mean longitudinal change over time, and Münster (PXD051600, n=10 adults) is null. Because these are different statistical contrasts (a protein can increase on average while increasing less in patients with larger motor gains), the available data yield neither a direct sign contradiction nor independent cross-cohort confirmation (0 replicated individual proteins across matched adult-only contrasts).",
+    "cohorts": [
+      {
+        "accession": "PXD054900",
+        "site": "Heidelberg (incl. PXD016757 subset)",
+        "nTotal": 24,
+        "cohortSizeLabel": "24 unique adults",
+        "status": "INDEPENDENT_ADULT_COHORT",
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD054900"
+      },
+      {
+        "accession": "PXD051600",
+        "site": "Münster (Lu 2024, PMID:38750052)",
+        "nTotal": 10,
+        "cohortSizeLabel": "10 adults",
+        "status": "INDEPENDENT_ADULT_COHORT",
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD051600"
+      },
+      {
+        "accession": "PXD065345",
+        "site": "Essen (Neuhoff 2025, PMID:40868076)",
+        "nTotal": 7,
+        "cohortSizeLabel": "7 adults",
+        "status": "INDEPENDENT_ADULT_COHORT",
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD065345"
+      },
+      {
+        "accession": "PXD047529",
+        "site": "Italy Mixed-Age Cohort",
+        "nTotal": 61,
+        "cohortSizeLabel": "61 total SMA (mixed-age)",
+        "status": "SEGREGATED_MIXED_AGE",
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD047529"
+      },
+      {
+        "accession": "PXD060060",
+        "site": "Graz Mixed-Age Cohort",
+        "nTotal": 13,
+        "cohortSizeLabel": "13 total SMA (1 SMA III, mixed-age)",
+        "status": "SEGREGATED_MIXED_AGE",
+        "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD060060"
+      }
+    ]
+  },
+  "trackComparison": {
+    "spurA_adultSma3": {
+      "label": "Track A · Chronic Treated Adult SMA Type II/III",
+      "researchSharePct": 40,
+      "coreFocus": "Preserved motor-unit function: NMJ transmission & fatigability (A46/A07/A55), surviving-MN excitability (A10/A20/A47), compartment-specific muscle contractility & axonal bioenergetics (A54/A24/A02/A03/A14).",
+      "topActionableGaps": [
+        "Adult >=18y exclusion in ARGX-119 MuSK Phase 2 SMA trial (NCT07287982).",
+        "Pending SYNAPSE-SMA (NCT05794139, Ignaseclant) readout in DMT-treated adults.",
+        "Zero longitudinal treated adult forearm/hand Dixon qMRI or post-DMT SFEMG cohorts."
+      ]
+    },
+    "spurB_earlyAndSafety": {
+      "label": "Track B · Early Infantile SMA & Long-Term Therapy Safety",
+      "researchSharePct": 15,
+      "coreFocus": "Pediatric myostatin add-on benchmark (SAPPHIRE 2–12y +1.8 HFMSE, adult transfer unproven), AAV9 TMA/hepatotoxicity/DRG safety (A53), SMN overexpression neurotoxicity (PMID:33795885), and early multi-organ bone/renal development (A51).",
+      "segregationRule": "Pediatric effect sizes and infantile pNF-H trajectories are strictly separated from adult SMA Type III reversibility estimates."
+    },
+    "a57_non5qSegregated": {
+      "label": "A57 · Non-5q SMA & Mechanistic Convergences (Strictly Segregated)",
+      "researchSharePct": 0,
+      "coreFocus": "IGHMBP2/SMARD1 (NCT05152823), BICD2, DYNC1H1, TRPV4, ASAH1, and AR/SBMA (NCT00004771 comparator) tracked for mechanistic convergence with 5q axes (A01–A52) without ever pooling into 5q-SMA clinical efficacy totals.",
+      "segregationRule": "Never pooled into 5q-SMA (MONDO:0019079) clinical efficacy or trial denominators."
+    }
+  },
+  "empiricalAddOnBenchmarks": [
+    {
+      "program": "Apitegromab + Nusinersen/Risdiplam (SAPPHIRE)",
+      "nct": "NCT05156320",
+      "pmid": "40818473",
+      "stratum": "Ages 2–12y non-ambulatory (n=156); exploratory 13–21y (n=32)",
+      "outcome": "+1.8 HFMSE combined (p=0.019); 20 mg/kg +1.4 NS (p=0.11); adult >21y & ambulant SMA3 OPEN",
+      "verdict": "POSITIVE_PEDIATRIC_ONLY"
+    },
+    {
+      "program": "Taldefgrobep alfa + DMT (RESILIENT)",
+      "nct": "NCT05337553",
+      "pmid": null,
+      "stratum": "5q SMA on stable DMT",
+      "outcome": "MFM32 +0.575 vs placebo (p=0.255 NS) — missed primary ITT endpoint",
+      "verdict": "MISSED_PRIMARY"
+    },
+    {
+      "program": "GYM329 + Risdiplam (MANATEE)",
+      "nct": "NCT05115110",
+      "pmid": null,
+      "stratum": "Pediatric/adolescent SMA on risdiplam",
+      "outcome": "Discontinued March 2026",
+      "verdict": "DISCONTINUED"
+    },
+    {
+      "program": "Pyridostigmine (SPACE)",
+      "nct": "NCT02941328",
+      "pmid": "36632180",
+      "stratum": "Treatment-naive SMA Type II–IV (n=35)",
+      "outcome": "Primary R-9HPT null (p=0.80); secondary ESTCS endurance HR=0.30",
+      "verdict": "NULL_PRIMARY_SECONDARY_FATIGUE_SIGNAL"
+    },
+    {
+      "program": "Ignaseclant / NMD670 (SYNAPSE-SMA)",
+      "nct": "NCT05794139",
+      "pmid": null,
+      "stratum": "Ambulant adult SMA Type III (n=52, stable DMT allowed)",
+      "outcome": "Completed June 3, 2026; results pending — decisive adult NMJ ClC-1 readout",
+      "verdict": "COMPLETED_RESULTS_PENDING"
+    },
+    {
+      "program": "ARGX-119 / Adimanebart (MuSK Agonist)",
+      "nct": "NCT07287982",
+      "pmid": null,
+      "stratum": "Pediatric SMA ages 5–<18y on stable DMT (n=60) — excludes adults >=18y",
+      "outcome": "Recruiting in pediatric SMA; ALS Phase 2a (NCT06441682) terminated Aug 2026 for futility",
+      "verdict": "RECRUITING_PEDIATRIC_ONLY"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "SMA Research Platform Open-Science Data and Verification Release"
+message: "If you use these derived 5q spinal muscular atrophy (5q-SMA) research datasets, evidence graphs, or export-firewall verification scripts, please cite this release using the metadata below."
+type: dataset
+version: "2026.12.15"
+date-released: "2026-12-15"
+authors:
+  - family-names: "Fischer"
+    given-names: "Christian"
+    affiliation: "Bryzant Labs"
+repository-code: "https://github.com/Bryzant-Labs/sma-research-open-data"
+url: "https://sma-research.info"
+license: CC-BY-4.0
+abstract: >-
+  Open-science Track-A derived data and reproducible verification release for
+  the SMA Research Platform covering 5q spinal muscular atrophy (MONDO:0019079,
+  ORPHA:70; causal locus SMN1 ENSG00000172062, strictly distinct from modifier
+  paralog SMN2
+  ENSG00000205571). Includes the 57-axis
+  platform summary with complete Open Targets 26.12 target coverage (201/201
+  full target profiles across all 57 axes), the chronic treated adult SMA Type
+  III (Spur A) clinical and CSF proteomics synthesis, the SMA-Null
+  counter-evidence and kill-switch addendum, UniProtKB reviewed human target
+  enrichment, the A51-A57 public dossiers (7 axes, 67/67 live-verified PubMed
+  PMIDs), the v159 structured axis index and 1,403-node / 2,569-edge
+  evidence graph, and a zero-dependency Python verification and F484/F485
+  public export firewall suite. Strictly separates 5q-SMA from Non-5q motor
+  neuronopathies (A57) and excludes all Track B non-commercial raw model
+  outputs and private backend infrastructure.
+keywords:
+  - "5q spinal muscular atrophy"
+  - "SMA"
+  - "SMN1"
+  - "SMN2"
+  - "adult SMA type III"
+  - "neuromuscular junction"
+  - "Open Targets"
+  - "counter-evidence"
+  - "evidence graph"
+  - "open science"
+  - "bioinformatics"
